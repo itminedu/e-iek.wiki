@@ -1,6 +1,6 @@
-# Μέθοδος Scrum Open Source Team Minedu eIEK(version 1.0)
-Πληροφοριακό Σύστημα Υποβολής Αιτήσεων Αποφοίτων ΙΕΚ για την Πιστοποίηση, τον Προγραμματισμό και τη Διενέργεια των Εξετάσεων και τη διαχείριση των Αποτελεσμάτων (Βεβαιώσεις, πιστοποιητικά). #
+# Μέθοδος Scrum Open Source Team Minedu eIEK(version 1.0) #
 
+Πληροφοριακό Σύστημα Υποβολής Αιτήσεων Αποφοίτων ΙΕΚ για την Πιστοποίηση, τον Προγραμματισμό και τη Διενέργεια των Εξετάσεων και τη διαχείριση των Αποτελεσμάτων (Βεβαιώσεις, πιστοποιητικά). 
 
 **Περιεχόμενα**
 
@@ -38,25 +38,39 @@ http://www.eoppep.gr/index.php/el/certification-exams/anakoinwseisiek
 
 (~) Ο scrum master πρέπει είναι μέλος της development team
 
-*Product Backlog*
 
 
-|_. Task παραδείγματα |_. Προτεραιότητα (min 1 - max 5) |_. Wiki url |
-| Καθορισμός και δημιουργία τους σχήματος της Βάσης | 5 |  |
-|Καθορισμός εμπλεκομένων φορέων (ΕΟΕΠΠ, Εξεταστικά κέντρα, Βαθμολογικά κέντρα) | 4 |  |
-|Οργάνωση και Διεξαγωγή των Εξετάσεων  | 2 |  |
-|Διαδικασία Βαθμολόγησης- Έκδοση Αποτελεσμάτων | 3 |  |
 
-*Καταγραφή απαιτήσεων* [[http://ostmgmt.minedu.gov.gr/projects/e-iek/wiki/%CE%9A%CE%B1%CE%B8%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CF%8C%CF%82_%CE%91%CF%80%CE%B1%CE%B9%CF%84%CE%AE%CF%83%CE%B5%CF%89%CE%BD]]
+**Scrum Meetings**
 
-*Διαχείριση Έργου Redmine*
+| Meeting| Πότε | Συμμετέχοντες
+| -------- | -------- |  -------- |
+|Sprint Planning meeting  | Πριν την έναρξη κάθε νέου sprint  | Product Owner, Scrum Master, Development team, Advisory Board, Extended develοpment team | 
+| Stand-up Meeting   | Κάθε μέρα   | Scrum Master, Development team, Extended develοpment team |
+
+
+**Product Backlog**
+
+Δεν καταγράφονται χρόνοι καθώς αυτοί αναφέρονται σε  issues του redmine του έργου.
+
+| Task |  Προτεραιότητα (min 1 - max 5)| 
+| -------- | -------- |  -------- |
+| Καθορισμός και δημιουργία τους σχήματος της Βάσης | 4 |  
+| Καθορισμός εμπλεκομένων φορέων (ΕΟΕΠΠ, Εξεταστικά κέντρα, Βαθμολογικά κέντρα)   | 3 |  
+| Οργάνωση και Διεξαγωγή των Εξετάσεων| 3 |  
+| Διαδικασία Βαθμολόγησης- Έκδοση Αποτελεσμάτων | 2 |  
+
+
+**Καταγραφή Απαιτήσεων**
+
+https://git.minedu.gov.gr/itminedu/e-iek/wikis/analysis
+
+
+**Διαχείριση Έργου Redmine**
+
 http://ostmgmt.minedu.gov.gr/projects/e-iek
 
-*Αποθετήριο Έργου*
+**Αποθετήριο Έργου**
+
 https://git.minedu.gov.gr/itminedu/e-iek
-
-*Modules e-iek*
-[[http://ostmgmt.minedu.gov.gr/projects/e-iek/wiki/Module_e-iek]]
-
-Sprint Backlog
 
