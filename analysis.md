@@ -1,4 +1,4 @@
-**Διάγραμμα BMPN** 
+**Αρχιτεκτονική Συστήματος Διάγραμμα BMPN** 
 [diagram_1_.bpmn](/uploads/364b52b634e5c976863633aa0320ba3d/diagram_1_.bpmn)
 [diagram.svg](/uploads/bf3a7bd56497930cad40475fd744f85e/diagram.svg)
 
