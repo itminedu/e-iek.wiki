@@ -5,6 +5,7 @@
 **Αρχιτεκτονική Συστήματος Διάγραμμα BPMN** 
 [diagram_1_.bpmn](/uploads/364b52b634e5c976863633aa0320ba3d/diagram_1_.bpmn)
 [diagram.svg](/uploads/bf3a7bd56497930cad40475fd744f85e/diagram.svg)
+![diagram](/uploads/9139add9fe697ba2b7d9bbac5ddb517b/diagram.svg)[διάγραμμα_αίτησης_υποψηφίου.bpmn](/uploads/c52c0888a032f55c60a82bfc15a596b2/διάγραμμα_αίτησης_υποψηφίου.bpmn)
 
 **Ροές Δεδομένων**
 
