@@ -3,3 +3,5 @@
 Μπορείτε να δείτε τις προδιαγραφές του έργου σύμφωνα με τα πλαίσια της διαδικασίας Agile / Scrum  στο https://git.minedu.gov.gr/itminedu/e-iek/wikis/scrum
 
 Η αναλυτική τεκμηρίωση των λειτουργικών απαιτήσεων συντηρείται στο https://git.minedu.gov.gr/itminedu/e-iek/wikis/analysis
+
+[ΦΕΚ_1354_Β_13_05_2016.pdf](/uploads/b0fc3dd8ea4e465f39165614e22bbd21/ΦΕΚ_1354_Β_13_05_2016.pdf)
