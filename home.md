@@ -5,3 +5,13 @@
 Η αναλυτική τεκμηρίωση των λειτουργικών απαιτήσεων συντηρείται στο https://git.minedu.gov.gr/itminedu/e-iek/wikis/analysis
 
 [ΦΕΚ_1354_Β_13_05_2016.pdf](/uploads/b0fc3dd8ea4e465f39165614e22bbd21/ΦΕΚ_1354_Β_13_05_2016.pdf)
+
+[ΚΥΑ_ΑΡΧΙΚΗΣ_ΦΕΚ_1098_Β_30_4_2014.pdf](/uploads/5838dbfe0163dfd44ca8d939c0d37853/ΚΥΑ_ΑΡΧΙΚΗΣ_ΦΕΚ_1098_Β_30_4_2014.pdf)
+
+[FEK_1422_9.7.15.pdf](/uploads/0ed5c1fe0fbb349ea7112ca87deb7657/FEK_1422_9.7.15.pdf)
+
+[FEK_1601_B_7.6.16.pdf](/uploads/0c47529027972b5780505814d5d4cf94/FEK_1601_B_7.6.16.pdf)
+
+[IEK_Prodiagrafes_25.2.16_VIVI.DOC](/uploads/4dd7f2d26689eea70648c8395dd9dd42/IEK_Prodiagrafes_25.2.16_VIVI.DOC)
+
+[ΔΙΑΓΡΑΜΜΑ_ΡΟΗΣ_ΕΡΓΑΣΙΩΝ_ΕΞΕΤΑΣΕΩΝ_ΠΙΣΤΟΠΟΙΗΣΗΣ_14.12.2016.doc](/uploads/fc1103117d8d8028176af8be3d696dc0/ΔΙΑΓΡΑΜΜΑ_ΡΟΗΣ_ΕΡΓΑΣΙΩΝ_ΕΞΕΤΑΣΕΩΝ_ΠΙΣΤΟΠΟΙΗΣΗΣ_14.12.2016.doc)
