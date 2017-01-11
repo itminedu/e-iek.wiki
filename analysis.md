@@ -7,6 +7,8 @@
 [diagram.svg](/uploads/bf3a7bd56497930cad40475fd744f85e/diagram.svg)
 ![diagram](/uploads/9139add9fe697ba2b7d9bbac5ddb517b/diagram.svg)[διάγραμμα_αίτησης_υποψηφίου.bpmn](/uploads/c52c0888a032f55c60a82bfc15a596b2/διάγραμμα_αίτησης_υποψηφίου.bpmn)
 ![scheduler](/uploads/1c2a280ee69d14aca9d6335b312b3385/scheduler.svg)[διάγραμμα_scheduler_για_εξετάσεις.bpmn](/uploads/de9505fba0aa9ec005dec470215e0dc5/διάγραμμα_scheduler_για_εξετάσεις.bpmn)
+![βαθμολόγηση](/uploads/35efd8ea52c91f50c074c3822c147f16/βαθμολόγηση.svg)[βαθμολόγηση.bpmn](/uploads/65c2815e9391cb753c71537e64514ab5/βαθμολόγηση.bpmn)
+
 **Ροές Δεδομένων**
 
 Το σύστημα θα αλληλεπιδρά με τα ακόλουθα υπάρχοντα πληροφοριακά συστήματα και ηλεκτρονικές υπηρεσίες: 
